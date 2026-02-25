@@ -1,0 +1,44 @@
+h1{
+    color: blue;
+}
+
+h2{
+    color: brown;
+}
+
+h3{
+    color: darkkhaki;
+}
+
+h4{
+    color: chocolate;
+}
+
+h5{
+    color: darkgoldenrod;
+}
+
+h6{
+    color: gold;
+}
+.premierp{
+    color: gray;
+}
+
+.deuxiemep{
+    color: darkolivegreen;
+}
+
+.premierspan{
+    color: forestgreen;
+}
+
+.deuxiemespan{
+    color: darkslategray;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
